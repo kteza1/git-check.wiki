@@ -10,4 +10,6 @@
 
 - [ ] **git diff / git diff --staged / git diff HEAD**  ..... Different diffs. non-staged/staged/all
 
+- [ ] **git rev-parse HEAD**   ..... Check your current commit version pointed by branch/HEAD
+
 
