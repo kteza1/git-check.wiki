@@ -8,6 +8,6 @@
 
 - [ ] **gitk filename**   .....   Change history of a file
 
-- [ ] **git diff / git diff --cached / git diff HEAD**  ..... Different diffs. Non staged/staged/all.
+- [ ] **git diff / git diff --cached / git diff HEAD**  ..... Different diffs. **non-staged/staged/all**.
 
 
