@@ -12,4 +12,6 @@
 
 - [ ] **git rev-parse HEAD**   ..... Check your current commit version pointed by branch/HEAD
 
+- [ ] **git clone -b mybranch --single-branch** ..... Gets just a branch
+
 
